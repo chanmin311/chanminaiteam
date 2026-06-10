@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #08080A;
+  color: #ECECED;
+}
+
+/* Custom smooth dark mode scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0C0C0E;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-color, #8B5CF6);
+}
+
+.custom-glow {
+  box-shadow: 0 0 50px -10px var(--brand-color-glow, rgba(139, 92, 246, 0.25));
+}
+
+.sparkle-pulse {
+  animation: shine 4s infinite alternate;
+}
+
+@keyframes shine {
+  0% { filter: drop-shadow(0 0 2px var(--brand-color, #8B5CF6)); }
+  100% { filter: drop-shadow(0 0 15px var(--brand-color, #8B5CF6)); }
+}
